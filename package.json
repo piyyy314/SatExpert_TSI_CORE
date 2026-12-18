@@ -27,7 +27,7 @@
     "react-dom": "^19.2.3",
     "recharts": "^3.8.1",
     "uuid": "^14.0.3",
-    "ws": "^8.22.1"
+    "ws": "^8.23.3"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.0",
