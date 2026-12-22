@@ -1,36 +1,22 @@
-# SatExpert Tactical SatCom Intelligence (TSI)
-
 <div align="center">
 
-[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Ready-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/)
-[![Google Cloud Run](https://img.shields.io/badge/Cloud_Run-Production-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/run)
-[![Cloud Build](https://img.shields.io/badge/Cloud_Build-Passing-34A853?logo=googlecloud&logoColor=white)](https://cloud.google.com/build)
-[![Artifact Registry](https://img.shields.io/badge/Artifact_Registry-OCI_v1-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/artifact-registry)
-[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
-[![CI / CD](https://img.shields.io/badge/CI%2FCD-Passing-success?logo=githubactions&logoColor=white)](https://github.com/)
+# ◇ SATEXPERT // TSI DEPLOYMENT WORKSPACE
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-6.4-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.3-38BDF8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Tauri v2](https://img.shields.io/badge/Tauri-v2-FFC131?logo=tauri&logoColor=black)](https://tauri.app/)
+**SATCOM FIELD TOOLS · PQC EXPERIMENTS · CONTAINERIZED DELIVERY**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Security Policy](https://img.shields.io/badge/Security-Policy_Enforced-red.svg)](SECURITY.md)
-[![NIST PQC](https://img.shields.io/badge/NIST_PQC-ML--KEM_%2F_ML--DSA-9333ea)](https://csrc.nist.gov/projects/post-quantum-cryptography)
-[![DEFCON](https://img.shields.io/badge/DEFCON_Readiness-LEVEL_1_VERIFIED-ff0055)](SECURITY.md)
-[![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-10b981)](SECURITY.md)
-[![WAF Baseline](https://img.shields.io/badge/WAF-Apache_HTTPD_2.4.58+-orange)](SECURITY.md)
-[![Tactical Alerts](https://img.shields.io/badge/Tactical_Alerts-Acoustic_Cues-cyan)](services/audioService.ts)
+[![CI](https://github.com/piyyy314/SatExpert_TSI_CORE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/SatExpert_TSI_CORE/actions/workflows/ci.yml)
+[![Build & Deploy](https://github.com/piyyy314/SatExpert_TSI_CORE/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/piyyy314/SatExpert_TSI_CORE/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 
-**Professional military-grade tactical ground station, SIGINT analyzer, and SATCOM intelligence suite.**
+*A deployment-oriented companion workspace for SATCOM engineering interfaces, cryptographic experiments, and containerized delivery.*
 
-[Documentation](README.md) • [Security Policy](SECURITY.md) • [Changelog](CHANGELOG.md) • [Contributing](CONTRIBUTING.md) • [Google Cloud Deployment](#-google-cloud-deployment)
+**Deployment boundary:** workflow badges report GitHub Actions results only. They do not establish a live Cloud Run production service, cloud authorization, or hardware certification. This repository is a companion to the separately maintained SatExpert TSI Core workspace.
 
 </div>
 
----
 
 ## 🛰️ Overview
 
